@@ -2,7 +2,7 @@
 
 This repository is the official implementation of DISCO: Internal Evaluation of Density-Based Clustering with Noise Labels.
 
-
+The easiest way to use DISCO is through the ```clustpy``` package, it is there under ```clustpy.metrics.internal.disco_score```.
 
 
 ## Motivational Figure
